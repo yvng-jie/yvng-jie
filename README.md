@@ -1,16 +1,44 @@
-yvng-jie
-========
-full-stack engineer
+<div align="center">
 
-  typescript  react  vue  node  python  next
-  pi  opencode
+# 👋 Hey there, I'm yvng-jie
+
+### 🚀 Full-Stack Developer | Open Source Enthusiast
+
+<p align="center">
+  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" />
+  <img src="https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black" />
+  <img src="https://img.shields.io/badge/Vue.js-4FC08D?style=flat-square&logo=vue.js&logoColor=white" />
+  <img src="https://img.shields.io/badge/Node.js-5fa04e?style=flat-square&logo=nodedotjs&logoColor=white" />
+  <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" />
+  <img src="https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white" />
+</p>
+
+</div>
 
 ---
 
-vue-cmdk ......... Command palette for Vue 3
-                   npm i vue-command-kit
-                   https://github.com/yvng-jie/vue-cmdk
+## Tech Stack
 
-devtools-cli ..... Terminal Swiss Army Knife
-                   npm i -g devkits
-                   https://github.com/yvng-jie/devtools-cli
+* **Languages & Core:** JavaScript (ES6+), TypeScript, Python
+* **Frontend:** React, Vue 3, Next.js, Tailwind CSS
+* **Backend & Tools:** Node.js, Git, CLI Development
+
+---
+
+## Featured Open Source Projects
+
+### ⚡ [devtools-cli](https://github.com/yvng-jie/devtools-cli)
+> Terminal Swiss Army Knife for developers.
+
+```bash
+npm install -g devkits
+```
+
+## vue-cmdk
+
+### ⚡ [vue-cmdk](https://github.com/yvng-jie/vue-cmdk)
+> Fast, composable, unstyled command palette for Vue 3.
+
+```bash
+npm install vue-command-kit
+```
