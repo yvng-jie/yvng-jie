@@ -27,11 +27,11 @@
 
 ## Featured Open Source Projects
 
-### ⚡ [devtools-cli](https://github.com/yvng-jie/devtools-cli)
-> Terminal Swiss Army Knife for developers.
+### ⚡ [devkits-cli](https://github.com/yvng-jie/devkits-cli)
+> Developer tools that never leave your terminal — decode JWTs, hash, Base64, colors and cron. Offline, pipe-friendly, `--json` everywhere.
 
 ```bash
-npm install -g devkits
+npm install -g devkits-cli   # provides the dt command
 ```
 
 ## vue-cmdk
