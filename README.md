@@ -34,8 +34,6 @@
 npm install -g devkits-cli   # provides the dt command
 ```
 
-## vue-cmdk
-
 ### ⚡ [vue-cmdk](https://github.com/yvng-jie/vue-cmdk)
 > Fast, composable, unstyled command palette for Vue 3.
 
