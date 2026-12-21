@@ -1,0 +1,53 @@
+header: yvng-jie@github
+width: 58
+font_size: 14
+github_user: yvng-jie
+uptime_since: 2016-12-27
+
+ascii:
+  image: assets/avatar-ascii.jpg
+  columns: 62
+  charset: letters
+  contrast: 1.15
+  remove_background: true
+  background_tolerance: 8
+  background_threshold: 250
+  equalize: true
+
+animation: boot
+window: card
+
+theme:
+  light: catppuccin-latte
+  dark: tokyo-night
+
+lines:
+  - Name: YANG JIE
+  - Role: Full-stack developer
+  - Focus: End-to-end problem solver
+  - Location: Tianjin
+  - Website: jiepp.com
+  -
+  - Languages.Programming: TypeScript, JavaScript, Python
+  - Stack.Frontend: React, Vue 3, Next.js, Tailwind CSS
+  - Stack.Backend: Node.js, CLI tooling
+  - Editor: VS Code
+  -
+  - section: Projects
+  - Projects.CLI: devkits-cli
+  - Projects.Vue: vue-cmdk
+  -
+  - section: Contact
+  - GitHub: github.com/yvng-jie
+  - Website: jiepp.com
+  -
+  - section: GitHub Stats
+  - Repos: "{repos}"
+  - Stars: "{stars}"
+  - Followers: "{followers}"
+  - Following: "{following}"
+  - Uptime: "{uptime}"
+
+output:
+  light: assets/portfetch-light.svg
+  dark: assets/portfetch-dark.svg

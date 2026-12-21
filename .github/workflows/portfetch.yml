@@ -1,0 +1,22 @@
+name: portfetch
+
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: "0 6 * * *"
+  push:
+    branches: [main]
+    paths: ["portfetch.yml", "assets/**"]
+
+permissions:
+  contents: write
+
+jobs:
+  render:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: ethanbrownecon/portfetch@v2.3.0
+        with:
+          config: portfetch.yml
+          commit-message: "chore: refresh profile card"
