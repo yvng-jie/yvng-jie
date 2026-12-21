@@ -16,7 +16,6 @@
 text{white-space:pre}
 @media (prefers-reduced-motion:reduce){*{animation:none!important}}
 </style>
-<rect x="0.5" y="0.5" width="985.4" height="627.0" rx="12" fill="#eff1f5" stroke="#ccd0da"/>
 <g>
 <text class="pf-art" style="animation:pf-k0 0.010s linear 0.200s both" x="28.00" y="150.80" textLength="345.60" lengthAdjust="spacing" xml:space="preserve">             1                      </text>
 <text class="pf-art" style="animation:pf-k0 0.010s linear 0.251s both" x="28.00" y="166.80" textLength="345.60" lengthAdjust="spacing" xml:space="preserve">             C::,....,;             </text>

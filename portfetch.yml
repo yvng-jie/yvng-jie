@@ -18,7 +18,7 @@ ascii:
   equalize: true
 
 animation: boot
-window: card
+window: none
 
 theme:
   light: catppuccin-latte
