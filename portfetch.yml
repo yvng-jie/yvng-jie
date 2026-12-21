@@ -52,5 +52,5 @@ lines:
   - Uptime: "{uptime}"
 
 output:
-  light: assets/portfetch-light.svg
-  dark: assets/portfetch-dark.svg
+  light: assets/profile-light.svg
+  dark: assets/profile-dark.svg
