@@ -1,12 +1,15 @@
 header: yvng-jie@github
 width: 58
-font_size: 14
+font_size: 16
+line_height: 22
+padding: 28
+gap: 28
 github_user: yvng-jie
 uptime_since: 2016-12-27
 
 ascii:
   image: assets/avatar-ascii.jpg
-  columns: 62
+  columns: 36
   charset: letters
   contrast: 1.15
   remove_background: true
@@ -29,9 +32,9 @@ lines:
   - Website: jiepp.com
   -
   - Languages.Programming: TypeScript, JavaScript, Python
+  - Languages.Systems: Go
   - Stack.Frontend: React, Vue 3, Next.js, Tailwind CSS
   - Stack.Backend: Node.js, CLI tooling
-  - Editor: VS Code
   -
   - section: Projects
   - Projects.CLI: devkits-cli
